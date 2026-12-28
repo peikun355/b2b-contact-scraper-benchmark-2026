@@ -1,0 +1,56 @@
+holdout_set,domain,bucket,ours_status,ours_total_emails,ours_clean_emails,ours_toxic_or_junk,ours_phones,ours_tech_count,ours_email_provider,legacy_total_emails,legacy_clean_emails,legacy_toxic_or_junk,legacy_phones
+holdout_1,btlaw.com,US Mid-Market / Regional Law Firm,enriched,3,3,0,1,9,Mimecast,3,2,1,2
+holdout_1,wipfli.com,US Mid-Market / Regional CPA Firm,enriched,4,4,0,8,9,Microsoft 365,7,7,0,10
+holdout_1,thesmiledesign.com,US SMB / Dental Group,enriched,0,0,0,0,5,Google Workspace,0,0,0,10
+holdout_1,southlandind.com,US Mid-Market / Commercial HVAC,enriched,0,0,0,3,7,Microsoft 365,0,0,0,4
+holdout_1,directiveconsulting.com,US Mid-Market / B2B Marketing Agency,enriched,3,3,0,1,12,Google Workspace,5,4,1,1
+holdout_1,cotopaxi.com,DTC Ecommerce / Shopify Plus,enriched,1,1,0,8,17,Google Workspace,2,1,1,10
+holdout_1,offermanwoodshop.com,DTC Ecommerce / WooCommerce,enriched,2,2,0,0,6,Google Workspace,2,2,0,0
+holdout_1,berlinpackaging.com,B2B Ecommerce / BigCommerce,enriched,0,0,0,1,14,Mimecast,1,1,0,1
+holdout_1,hellyhansen.com,DTC Ecommerce / Magento,unreachable,0,0,0,0,0,,0,0,0,0
+holdout_1,bembien.com,DTC Ecommerce / Squarespace,enriched,1,1,0,3,9,Google Workspace,3,2,1,10
+holdout_1,sevdesk.de,DE B2B SaaS / Impressum,enriched,2,2,0,1,3,Microsoft 365,3,2,1,1
+holdout_1,doctolib.fr,FR Healthtech / Mentions Legales,enriched,2,1,1,0,10,Google Workspace,4,2,2,0
+holdout_1,es-tecnologia.es,ES IT Integrator / Aviso Legal,enriched,1,1,0,2,1,Custom SMTP,1,1,0,2
+holdout_1,afas.nl,NL ERP Software / Contact & KvK,enriched,2,2,0,2,2,Microsoft 365,4,4,0,5
+holdout_1,cybozu.co.jp,JP Enterprise SaaS / Corporate Info,enriched,0,0,0,0,2,Microsoft 365,0,0,0,0
+holdout_1,clay.com,B2B SaaS / Webflow,enriched,1,1,0,0,13,Google Workspace,1,1,0,0
+holdout_1,plain.com,B2B SaaS / Framer,enriched,1,1,0,0,5,Google Workspace,3,2,1,0
+holdout_1,scrapingbee.com,DevTools API / HubSpot CMS,enriched,2,2,0,0,8,Google Workspace,2,2,0,0
+holdout_1,dub.co,DevTools SaaS / Next.js,enriched,2,2,0,0,6,Google Workspace,3,2,1,0
+holdout_1,npdigital.com,B2B Agency / WordPress,enriched,1,1,0,1,6,Custom SMTP,3,3,0,1
+holdout_1,fastenal.com,Traditional B2B / Industrial Distributor,unreachable,0,0,0,0,0,,0,0,0,0
+holdout_1,chrobinson.com,Traditional B2B / Logistics,unreachable,0,0,0,0,0,,0,0,0,0
+holdout_1,slalom.com,Traditional B2B / Consulting,enriched,0,0,0,0,3,Proofpoint,0,0,0,0
+holdout_1,kimptonhotels.com,Hospitality / Multi-Property Directory,enriched,0,0,0,2,4,Proofpoint,0,0,0,2
+holdout_1,mit.edu,University / Legacy Directory,enriched,5,5,0,2,5,Microsoft 365,15,15,0,10
+holdout_1,trustpilot.com,Hard Edge / Cloudflare WAF-heavy,unreachable,0,0,0,0,0,,0,0,0,0
+holdout_1,figma.com,Hard Edge / JS-heavy SPA,enriched,0,0,0,0,15,Google Workspace,4,1,3,0
+holdout_1,izzywheels.com,Hard Edge / Wix Small Business,enriched,1,1,0,1,5,Google Workspace,1,1,0,1
+holdout_1,iveymechanical.com,Hard Edge / Quirky URL (Uppercase + www + Path),enriched,0,0,0,8,3,Mimecast,0,0,0,10
+holdout_1,nonexistent-bench-holdout-9f4k2x.com,Hard Edge / Dead NXDOMAIN,unreachable,0,0,0,0,0,,0,0,0,0
+holdout_2,clarkhill.com,US/UK Mid-Market / Law Firm,enriched,8,8,0,1,7,Mimecast,4,4,0,10
+holdout_2,mnp.ca,CA Mid-Market / Accounting,enriched,15,15,0,8,9,Microsoft 365,15,15,0,10
+holdout_2,mb2dental.com,US Mid-Market / Dental Group,enriched,2,2,0,1,11,Microsoft 365,2,2,0,2
+holdout_2,henselphelps.com,US Mid-Market / Construction,enriched,0,0,0,0,9,Custom SMTP,15,15,0,4
+holdout_2,powerdigitalmarketing.com,US Mid-Market / Marketing Agency,enriched,0,0,0,1,6,Google Workspace,0,0,0,1
+holdout_2,ridge.com,DTC Ecommerce / Shopify Plus,enriched,1,1,0,0,10,Google Workspace,4,3,1,0
+holdout_2,landyachtz.com,DTC Ecommerce / WooCommerce,enriched,0,0,0,2,11,Microsoft 365,1,1,0,2
+holdout_2,blackdiamondequipment.com,DTC Ecommerce / BigCommerce,enriched,1,0,1,0,5,Microsoft 365,13,2,11,10
+holdout_2,aaksonline.com,DTC Ecommerce / Squarespace,enriched,1,1,0,0,3,Custom SMTP,1,1,0,0
+holdout_2,monin.com,B2B & DTC / Magento,enriched,2,2,0,0,14,Custom SMTP,0,0,0,0
+holdout_2,datev.de,DE Tax SaaS / Impressum,enriched,8,8,0,8,3,Custom SMTP,1,1,0,0
+holdout_2,legrand.fr,FR Industrial / Mentions Legales,enriched,0,0,0,3,9,Microsoft 365,0,0,0,2
+holdout_2,moneybird.nl,NL Accounting SaaS / Contact,enriched,0,0,0,0,3,Google Workspace,0,0,0,0
+holdout_2,fattureincloud.it,IT Invoicing SaaS / Contatti,enriched,1,1,0,0,8,Proofpoint,1,1,0,0
+holdout_2,freee.co.jp,JP Cloud Accounting SaaS,enriched,0,0,0,0,14,Google Workspace,0,0,0,0
+holdout_2,kinsta.com,B2B Hosting / WordPress,enriched,1,1,0,1,13,Custom SMTP,2,1,1,1
+holdout_2,lattice.com,B2B HR SaaS / Webflow,enriched,0,0,0,0,10,Google Workspace,1,1,0,0
+holdout_2,clerk.com,DevTools Auth / Next.js,enriched,2,2,0,0,5,Google Workspace,3,2,1,0
+holdout_2,quinyx.com,B2B Workforce / HubSpot CMS,enriched,10,10,0,3,10,Google Workspace,10,10,0,6
+holdout_2,pitch.com,B2B SaaS / Framer,enriched,1,1,0,0,7,Google Workspace,4,2,2,0
+holdout_2,grainger.com,Traditional B2B / Industrial,enriched,0,0,0,1,1,Microsoft 365,0,0,0,0
+holdout_2,omnihotels.com,Hospitality / Multi-Property,unreachable,0,0,0,0,0,,0,0,0,0
+holdout_2,sonjavanduelmen.com,Hard Edge / Wix Small Business,enriched,1,1,0,1,5,Google Workspace,1,1,0,1
+holdout_2,glassdoor.com,Hard Edge / Cloudflare WAF,unreachable,0,0,0,0,0,,0,0,0,0
+holdout_2,qa-blind-holdout2-dead-7z3m8q.com,Hard Edge / Dead NXDOMAIN,unreachable,0,0,0,0,0,,0,0,0,0
